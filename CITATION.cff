@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+type: software
+title: "Metabolite-GEN"
+authors: Swapnil Chavan
+affiliation: "RISE Research Institutes of Sweden"
+orcid: "https://orcid.org/0000-0003-4158-4148"
+# Uncomment and fill in when you tag a release:
+# version: "1.0.0"
+# date-released: "2026-12-26"
+repository-code: "https://github.com/swapchavan/Metabolite_GEN"
+license: BSD-3-Clause
+keywords:
+  - graph neural networks
+  - graph edit network
+  - metabolite prediction
+  - Phase I metabolism
+  - sites of metabolism
+preferred-citation:
+  type: article
+  title: "Metabolite-GEN: integrated prediction of sites of metabolism, reaction class, and metabolite structures using graph edit networks"
+  authors: Swapnil Chavan
+  affiliation: "RISE Research Institutes of Sweden"
+  journal: "Frontiers in Pharmacology"
+  volume: 17
+  start: "1972561" # article number
+  year: 2026
+  month: 10
+  date-published: "2026-10-26"
+  doi: "10.3389/fphar.2026.1972561"
+  url: "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1972561/full"
